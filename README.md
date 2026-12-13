@@ -14,6 +14,21 @@
 - **专人严选**：由专人筛选模型与服务，帮你减少选择成本。
 - **开发者友好**：通过 API 将模型能力接入自己的应用与工具。
 
+## 国产模型目录与倍率
+
+以下列出 iToken 当前公开价格目录中的全部国产模型 ID（核对日期：2026-12-13）。目录中的 `模型倍率` 字段目前均为 **37.5**。这些模型当前使用分段计价；模型倍率字段不等于最终调用单价，实际费用以[网站模型与价格页面](https://itokening.com/pricing)的实时报价为准。
+
+| 厂商 | 当前目录中的模型 ID | 模型倍率 |
+| --- | --- | ---: |
+| DeepSeek | `deepseek-v4.1-flash-A`、`deepseek-v4.1-flash-B`、`deepseek-v4.1-flash`、`deepseek-v4.1-flash-1017`、`deepseek-v4.1-flash-1017-A`、`deepseek-v4.1-flash-1017-B`、`deepseek-v4-pro-0813`、`deepseek-v4-pro-0813-A` | 37.5 |
+| 阿里通义千问 | `qwen3.8-max`、`qwen4-max` | 37.5 |
+| 智谱 GLM | `glm-5.3`、`glm-5.3-flash` | 37.5 |
+| 月之暗面 Kimi | `kimi-k3.1-pro` | 37.5 |
+| MiniMax | `minimax-m3.1-flash` | 37.5 |
+| 小米 MiMo | `mimo-v2.6-pro` | 37.5 |
+
+模型目录和计价会调整，请以网站实时信息为准。
+
 无论你是在构建 AI 产品、开发个人项目，还是寻找适合团队的模型服务，都可以从这里开始。
 
 **[访问 iToken →](https://itokening.com/)**
@@ -36,6 +51,21 @@
 - **Stable and fast**: Built with a focus on reliability and responsive performance for your workflows.
 - **Carefully curated**: Models and services are selected by people to make choosing easier.
 - **Developer friendly**: Bring AI capabilities into your own applications and tools via API.
+
+## Chinese AI Models and Model Ratios
+
+The table lists every Chinese model ID in iToken's currently published pricing catalog (checked on 2026-12-13). The catalog's `model_ratio` field is currently **37.5** for each entry. These models currently use tiered pricing, so this ratio is not the final per-request price. See the [live model and pricing page](https://itokening.com/pricing) for current charges.
+
+| Provider | Model IDs in the current catalog | Model ratio |
+| --- | --- | ---: |
+| DeepSeek | `deepseek-v4.1-flash-A`, `deepseek-v4.1-flash-B`, `deepseek-v4.1-flash`, `deepseek-v4.1-flash-1017`, `deepseek-v4.1-flash-1017-A`, `deepseek-v4.1-flash-1017-B`, `deepseek-v4-pro-0813`, `deepseek-v4-pro-0813-A` | 37.5 |
+| Alibaba Qwen | `qwen3.8-max`, `qwen4-max` | 37.5 |
+| Zhipu GLM | `glm-5.3`, `glm-5.3-flash` | 37.5 |
+| Moonshot Kimi | `kimi-k3.1-pro` | 37.5 |
+| MiniMax | `minimax-m3.1-flash` | 37.5 |
+| Xiaomi MiMo | `mimo-v2.6-pro` | 37.5 |
+
+The model catalog and pricing may change. Check the website for current details.
 
 Whether you're building an AI product, working on a personal project, or looking for model APIs for your team, start here.
 
